@@ -1,7 +1,9 @@
 # gpu-aac-lab
 
 <!-- atlas:overview -->
-[![AAC Lab illustrated overview](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/reel/aac.webp)](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/5)
+[![Measure the stages before parallelizing · animated illustration](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/covers/6.gif)](engineering/decisions/01.md)
+
+[**Engineering challenge**](engineering/decisions/01.md) · [View data](engineering/results.csv) · [Inspect code](https://github.com/SandeepMadhavarapu/AAC/blob/2b9591ab49e7700ede36acae03ee5387c8bacc99/bench.py#L15-L43) · [Run checks](engineering/decisions/01.md#reproduce)
 
 [**Watch chapter ↗**](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/5) · [Evidence](README.md) · [Other projects](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/)
 

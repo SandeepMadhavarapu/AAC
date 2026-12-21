@@ -1,0 +1,5 @@
+stage,elapsed_ms,cpu_threads,input
+MDCT,143,2,80 seconds stereo
+thresholds,18,2,80 seconds stereo
+trial_quantization_31_gains,4100,2,80 seconds stereo
+reservoir,30,2,2000 frames
