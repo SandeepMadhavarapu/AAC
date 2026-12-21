@@ -1,0 +1,22 @@
+name: Reproduce locally
+on:
+  workflow_dispatch:
+  push:
+    paths: ['engineering/check.sh','.github/workflows/local-check.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: bash engineering/check.sh
+        env:
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
