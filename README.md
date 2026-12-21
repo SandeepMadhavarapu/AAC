@@ -1,5 +1,24 @@
 # gpu-aac-lab
 
+<!-- atlas:overview -->
+[![AAC Lab illustrated overview](https://raw.githubusercontent.com/SandeepMadhavarapu/SandeepMadhavarapu/main/reel/aac.webp)](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/5)
+
+[**Watch chapter ↗**](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/5) · [Evidence](README.md) · [Other projects](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/)
+
+<details>
+<summary>Which audio encoding stages benefit from parallel work?</summary>
+
+Batch the transform and trial gains while preserving the sequential bit reservoir.
+
+**Evidence** — On a two-thread CPU batch of 80 seconds of stereo audio, trial quantization took 4.1 s versus 143 ms for MDCT.
+
+**Limits** — CPU timings only. This is an AAC-style experimental core, not a conforming codec.
+
+**Try it** — Run python -m pytest -q and python bench.py --streams 16 --seconds 5 after setup.
+
+</details>
+<!-- /atlas:overview -->
+
 A small, tested prototype of the **parallel core of an AAC-style audio encoder** in PyTorch, built to answer one question: *which parts of an AAC encoder actually parallelize on a GPU, and which don't?*
 
 It is **not** a conformant AAC encoder (no official Huffman tables, scale-factor bands, TNS, M/S or ADTS framing). It implements the parts that decide the GPU design and measures them.
